@@ -6,6 +6,7 @@ jobs:
 
   first-job:
     runs-on: ubuntu-latest
+    steps:
       - name: VS First step
         run: echo "This is my first VS WorkFlow"
 
@@ -13,8 +14,12 @@ jobs:
         run: echo "This is my Second VS WorkFlow" 
 
 
+
+
+      
   second-job:
     runs-on: ubuntu-latest
+    steps:
       - name: VS First Hello
         run: echo "This is my first VS Hello World"
 
