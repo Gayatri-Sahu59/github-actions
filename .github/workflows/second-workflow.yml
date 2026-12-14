@@ -1,0 +1,22 @@
+name: Second WorkFlow
+
+on: workflow_dispatch
+
+jobs:
+
+  first-job:
+    runs-on: ubuntu-latest
+      - name: VS First step
+        run: echo "This is my first VS WorkFlow"
+
+      - name: VS Second step
+        run: echo "This is my Second VS WorkFlow" 
+
+
+  second-job:
+    runs-on: ubuntu-latest
+      - name: VS First Hello
+        run: echo "This is my first VS Hello World"
+
+      - name: VS Second Bye
+        run: echo "This is my Second VS Bye-Bye" 
