@@ -20,4 +20,4 @@ jobs:
         run: java-code/Index.java
 
       - name: Run Java Code
-        run: java Index
+        run: java -cp java-code Index
