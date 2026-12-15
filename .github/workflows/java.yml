@@ -17,7 +17,7 @@ jobs:
           java-version: '17'
 
       - name: Compile Java Code
-        run: java-code/Index.java
+        run: javac java-code/Index.java
 
       - name: Run Java Code
         run: java -cp java-code Index
