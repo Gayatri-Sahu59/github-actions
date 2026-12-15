@@ -16,5 +16,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Apple Fruit
-        run: echo This is very sweet & tasty fruit
+        run: echo "This is very sweet & tasty fruit"
 
